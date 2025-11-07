@@ -80,3 +80,8 @@ $ npm run dev
 3. `npm i` か `npm ci` を実行。多分前者で十分。
 4. VScode を再起動。
 5. 改行をいっぱい入れたり、適当なコンポーネントの import order をいじってみて、保存する。ファイルが正しく成形されたら成功。
+
+## **5. Optional**
+おすすめのVScode拡張機能。
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+  誰の変更かがわかりやすくなる。
