@@ -79,4 +79,4 @@ $ npm run dev
   - [Prettier-ESLint](https://marketplace.visualstudio.com/items?itemName=rvest.vs-code-prettier-eslint)
 3. `npm i` か `npm ci` を実行。多分前者で十分。
 4. VScode を再起動。
-5. 改行をいっぱい入れたり、適当なコンポーネントの import order をいじってみて、保存する。ファイルが正しく整形されたら成功。
+5. 改行をいっぱい入れたり、適当なコンポーネントの import order をいじってみて、保存する。ファイルが正しく成形されたら成功。
