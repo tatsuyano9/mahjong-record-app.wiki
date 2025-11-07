@@ -83,4 +83,4 @@ $ npm run dev
 
 ## **5. Optional**
 おすすめのVScode拡張機能。
-- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens): 誰の変更かがわかりやすくなる。
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens): 各行の変更が誰の変更かがわかりやすくなる。
