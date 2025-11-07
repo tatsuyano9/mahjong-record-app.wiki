@@ -7,7 +7,7 @@
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 $ brew install git
 ```
-以下を実行してバージョンが表示されたなら、Step0はスキップしてOK。
+以下を実行してバージョンが表示されたなら、上記のインストールはスキップしてOK。
 ```bash
 $ brew -v
 $ git -v
