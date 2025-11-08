@@ -27,6 +27,7 @@ $ vim ~/.gitconfig
     co = checkout
     br = branch
 ```
+aliasを設定することで、コマンドを短縮できる。上記のように設定することで、例えば`git checkout branch-a`を`git co branch-a`とできる。
 
 ## **1. リポジトリをクローン** 
 ```bash
