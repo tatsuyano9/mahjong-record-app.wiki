@@ -1,17 +1,20 @@
 # Environment Setup
 
 ## **0. homebrewとgitをインストール**
+### HomebrewとGitの確認
+以下を実行してバージョンが表示されたなら、以下のインストールはSkipしてOK。
+```bash
+$ brew -v
+$ git -v
+```
+
 ### インストール方法
 これらが入ってないことは多分ないと思うが、念の為インストール方法を示しておく。
 ```bash
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 $ brew install git
 ```
-以下を実行してバージョンが表示されたなら、上記のインストールはスキップしてOK。
-```bash
-$ brew -v
-$ git -v
-```
+
 ### `.gitconfig`の設定
 ```bash
 $ cd ~
