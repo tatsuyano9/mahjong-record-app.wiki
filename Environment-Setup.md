@@ -56,7 +56,7 @@ $ npm run dev
 
 ## **4. コード成形リンターの設定**
 コードスタイルは人によって様々で、それをPRで指摘されてしまうのはストレスなので、自動成形ルールを定めてこれを解決する。
-1. プロジェクトのルートディレクトリ(`mahjong-record-app`のこと)に `.vscode/settings.json` を作成。内容は以下の通り。
+1. プロジェクトのルートディレクトリ(`mahjong-record-app`のこと)に `.vscode/settings.json` を作成。ちなみにこの`.vscode/settings.json`はバージョン管理されないようにしているので、好きにいじってOK。内容は以下の通り。
 ```json
 {
   "editor.formatOnSave": true,
