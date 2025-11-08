@@ -9,7 +9,6 @@ $ git -v
 ```
 
 ### インストール方法
-これらが入ってないことは多分ないと思うが、念の為インストール方法を示しておく。
 ```bash
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 $ brew install git
