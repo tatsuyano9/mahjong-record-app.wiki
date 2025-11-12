@@ -82,6 +82,8 @@ $ npm run dev
 3. `npm i` か `npm ci` を実行。多分前者で十分。
 4. VScode を再起動。
 5. 改行をいっぱい入れたり、適当なコンポーネントの import order をいじってみて、保存する。ファイルが正しく成形されたら成功。
+6. (上記で動作しない場合)VScodeの設定を開き(cmd + ,)、検索ボックスに"format"などと入れる。以下のFormat On Saveにチェックし、Default FormatterをPrettier ESLintに設定する。
+<img width="1196" height="779" alt="image" src="https://github.com/user-attachments/assets/d6e22e60-f75e-468f-9703-1c09185efa54" />
 
 ## **5. githooksの有効化**
 4.のlinterが正常に動作しなかった場合でもコードの自動補完ルールが保たれるようにするため、コミット前にprettierとeslintによる成形を自動で行うカスタムフックを追加した。これを利用するためには、各自のローカル環境で.githooksディレクトリにパスを通す必要がある。
