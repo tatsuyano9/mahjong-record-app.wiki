@@ -45,7 +45,6 @@ $ nvm install $(cat .nvmrc)
 $ nvm use $(cat .nvmrc)
 $ nvm alias default $(cat .nvmrc)
 $ npm install
-$ npm run husky:prepare
 ```
 
 ## **3. ローカルでアプリケーションを起動**
@@ -84,6 +83,12 @@ $ npm run dev
 4. VScode を再起動。
 5. 改行をいっぱい入れたり、適当なコンポーネントの import order をいじってみて、保存する。ファイルが正しく成形されたら成功。
 
-## **5. Optional**
+## **5. githooksの有効化**
+4.のlinterが正常に動作しなかった場合でもコードの自動補完ルールが保たれるようにするため、コミット前にprettierとeslintによる成形を自動で行うカスタムフックを追加した。これを利用するためには、各自のローカル環境で.githooksディレクトリにパスを通す必要がある。
+```sh
+$ git config core.hooksPath .githooks
+```
+
+## **6. Optional**
 おすすめのVScode拡張機能。
 - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens): 各行の変更が誰の変更かがわかりやすくなる。
