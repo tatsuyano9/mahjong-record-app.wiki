@@ -94,3 +94,4 @@ $ git config core.hooksPath .githooks
 ## **6. Optional**
 おすすめのVScode拡張機能。
 - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens): 各行の変更が誰の変更かがわかりやすくなる。
+- [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme): なんかVScodeのファイルアイコンがいい感じになる。
