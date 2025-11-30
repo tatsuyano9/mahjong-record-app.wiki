@@ -9,7 +9,7 @@ Tailwind CSS のクラスを間接的に生成することで、複雑なレイ�
 
 - margin や padding を オブジェクト形式で柔軟に指定したい
 
-- gap を **semantic なサイズ名（`small` / `medium` / `large`）**で扱いたい
+- gap を **semantic なサイズ名（`small` / `medium` / `large`）** で扱いたい
 
 - `width, height, background, border` などを props ベースで記述したい
 
