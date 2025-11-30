@@ -1,4 +1,4 @@
-# UI component - <Spacer>
+# UI component - Spacer
 
 ## Overview
 
