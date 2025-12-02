@@ -206,3 +206,30 @@ UI ルールの統一や保守性の向上に大きく寄与します。
 - Tailwind クラスの自動生成で記述量を削減
 
 - UI の統一性を保ちやすい
+
+## Remarks
+
+サイズ名とその実値は以下の表の通り。
+| サイズ名       | Padding [px] | Margin [px] | Gap [px] | 
+| :------------: | :----------: | :---------: | :------: | 
+| custom-xxsmall | 2            | 2           | --       | 
+| xxxsmall       | --           | --          | 4        | 
+| xxsmall        | 4            | 4           | 8        | 
+| xsmall         | 8            | 8           | 12       | 
+| custom-small   | 10           | 10          | --       | 
+| small          | 12           | 12          | 16       | 
+| custom-medium  | 14           | --          | --       | 
+| medium         | 16           | 16          | 20       | 
+| custom-large   | 18           | --          | --       | 
+| large          | 20           | 20          | 24       | 
+| xlarge         | 24           | 24          | 32       | 
+| xxlarge        | 32           | 32          | 40       | 
+| 3xlarge        | 40           | 40          | 48       | 
+| 4xlarge        | 48           | 48          | 56       | 
+| custom-5xlarge | 52           |             |          | 
+| 5xlarge        | 56           |             |          | 
+| 6xlarge        | 64           |             |          | 
+| 7xlarge        | 72           |             |          | 
+| 8xlarge        | 80           |             |          | 
+| 9xlarge        | 88           |             |          | 
+| 10xlarge       | 96           |             |          | 
