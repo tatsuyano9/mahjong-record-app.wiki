@@ -79,7 +79,7 @@ padding も margin と同様に指定できます。
 
 ### 3. Gap（子要素間のスペース）
 
-gap は display が flex か grid のときのみ有効です。
+gap は **display が flex か grid のときのみ有効です。**
 ```ts
 <Spacer display="flex flex-col" gap="small">
   <ItemA />
