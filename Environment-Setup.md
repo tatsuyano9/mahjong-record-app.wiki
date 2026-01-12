@@ -22,8 +22,8 @@ $ vim ~/.gitconfig
 開いたエディタに以下を貼り付けた上で、nameとemailのところを自分のgithubのアカウントに合わせて設定する。
 ```sh
 [user]
-    name = your.github.username
-    email = your.github.email@xxx.com
+    name = {your.github.username}
+    email = {your.github.email@xxx.com}
 [alias]
     cm = commit
     co = checkout
