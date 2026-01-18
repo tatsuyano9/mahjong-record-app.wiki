@@ -53,7 +53,7 @@ $ npm run dev
 ```
 [http://localhost:3000](http://localhost:3000)にアクセスする。
 
-## **4. コード成形リンターの設定**
+## **4. コード成形: Prettier + ESlint の設定方法**
 コードスタイルは人によって様々で、それをPRで指摘されてしまうのはストレスなので、自動成形ルールを定めてこれを解決する。
 1. プロジェクトのルートディレクトリ(`mahjong-record-app`のこと)に `.vscode/settings.json` を作成。ちなみにこの`.vscode/settings.json`はバージョン管理されないようにしているので、好きにいじってOK。内容は以下の通り。
 ```json
